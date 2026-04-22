@@ -2,6 +2,23 @@
 
 This directory contains the customer service agent and its evaluation tests.
 
+## Setup
+
+### 1. Set Your GCP Project ID
+
+Create a file at `~/project_id.txt` with your Google Cloud project ID:
+
+```bash
+echo "your-project-id" > ~/project_id.txt
+```
+
+For example:
+```bash
+echo "gde-agent-eval" > ~/project_id.txt
+```
+
+This file is used by `billing-enablement.py` to link your project to a billing account.
+
 ## Running Evaluations
 
 There are two ways to run evaluations:

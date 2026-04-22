@@ -1,0 +1,135 @@
+{
+  "eval_set_id": "eval_set_1",
+  "name": "eval_set_1",
+  "eval_cases": [
+    {
+      "eval_id": "Hi_Im_customer_CUST001_Can_you_check_my_orde",
+      "conversation": [
+        {
+          "invocation_id": "e-8cb46548-be80-4a31-acca-43d1bcd3f6af",
+          "user_content": {
+            "parts": [
+              {
+                "text": "Hi, I'm customer CUST001. Can you check my orders? I need a refund for order ORD-102. It arrived damaged."
+              }
+            ],
+            "role": "user"
+          },
+          "final_response": {
+            "parts": [
+              {
+                "text": "No problem! I've processed a full refund for your order ORD-102. You should see the refund of $35.0 reflected in your account shortly.\n\nHere's your updated order history, CUST001:\n\n*   **Order ID:** ORD-101\n    *   **Date:** 2023-10-15\n    *   **Items:** Wireless Headphones\n    *   **Status:** delivered\n    *   **Total:** $120.0\n\n*   **Order ID:** ORD-102\n    *   **Date:** 2023-11-01\n    *   **Items:** USB-C Cable, Phone Case\n    *   **Status:** refunded\n    *   **Total:** $35.0\n\nIs there anything else I can help you with today? 🛍️\n"
+              }
+            ],
+            "role": "model"
+          },
+          "intermediate_data": {
+            "invocation_events": [
+              {
+                "author": "customer_service_agent",
+                "content": {
+                  "parts": [
+                    {
+                      "function_call": {
+                        "id": "adk-7b571938-0777-4af5-8ed6-efab644dd993",
+                        "args": {
+                          "reason": "damaged",
+                          "order_id": "ORD-102"
+                        },
+                        "name": "issue_refund"
+                      },
+                      "thought_signature": "CsoHAY89a19UccPopI0-PajA9haHC5KzpN0ZJehS-v3c9ih6QIZtqWPTs7T4wdteS8A9JtQ-5Peros_DmJa0TFxYIOMEJ2p_8H5tctGQoT6-s0cn8A5wTBvNKN4t-R2d9h34PAkleJL6BQI0AaETTKh71BDMK0q3Y17Hu667EprErk7e2YHaZaOFO5ETfvwvo-bsf_CqnF8_uzahG7qxIl8yL96Yl_RxnIyqDgiDvta-7ZlIxmjX-F2HlIEEMF995NpGk3GgsV0AvDobEPrt9aKV-wP3GcE8crkLrmc63bPqub7yse0ZUPh1mpdHM1pgSOKg4KIJAIAiPmV_DtERngkznG4BknvoIrNorGNIMTXoPDNCCch6kCrdL-v_dJ-cdeFgX1xoBHXBbw38jSka9flt8kJv4z40DV8o7VEJIEx7oU-BpOeHLbHG0c3VQbGWj9Q-P25Vc9BRRPFuFgvhmHNuj8zNhY3FTjWJ14XYAHk4poeF0P-fVqMneerXL2OiyvjeJRkjK6po8Zq3QI2toD05GJts2amhalPIvO5Q-S-E36c0zPK5WBBVXkRoWBLlieeBbgOi2epBinH4exmOoqtaQGucDHPGKpSMkWcjhkZi0cNm8oK08Bh18l6XERZNenQKficdwJvuYOoDjmitwUcYzDekhSK8hCcpGxvkOakofqOIPYVr1m2Kwo9UUQTllEzHApI6zF_DcOdInxusVoxAjj1uKMon3nb-pKhpecLGYqFJSGhRYp99AA2ciVqsvvQNBQS7ulzPUijO50LIVz77D9zpRJZYbr7Ai0qTbY7VDOOsmTBUAoVfWW73Ulgl4NLi9IDNstzSzuAs0XpcwBJ6V8Dwce2BeagmE94Idxp5sN_jwnJEHBly7IrXSXnaUvg2LTcVoJnEtJhFTJzSFwOyhqwPs1J4S_R599EY-f5bSaYVFOIubxRJa5WxC7dLQh9f1sqmSZAncT6N4ZAsda0hXwm9altuTmBxsp4PGeF9qZY0h-7eJj-PELWghGlsYd5wbRO43_Xn4F67oL6-hioFVgPNFR2LgfHjJWKQgXXH0o2wfaPWwc-dRj4loDDQ0ZZEfrtNLNEjtzY-YA4yeQT04XVuI5zhbMs_vTHsHocwUThcH4eSNW-Qb3XyZtCZcie8Oaqjp8lX7ywrWKqp4dD-aiwHlY368nrtMLVXm2osnYh_OXuvx8be6KIkw9-8g9CfkEc6QnWecauyO5xahNuPXG4Q3ymgfEibWnOegwsoMb9Eo4cZgRGXHqfZllX1yZvycDc4mlefuEhF1w=="
+                    }
+                  ],
+                  "role": "model"
+                }
+              },
+              {
+                "author": "customer_service_agent",
+                "content": {
+                  "parts": [
+                    {
+                      "function_response": {
+                        "id": "adk-7b571938-0777-4af5-8ed6-efab644dd993",
+                        "name": "issue_refund",
+                        "response": {
+                          "status": "success",
+                          "order_id": "ORD-102",
+                          "new_status": "refunded",
+                          "refund_amount": "Full refund of $35.0 processed",
+                          "message": "Refund issued for order ORD-102 due to: damaged"
+                        }
+                      }
+                    }
+                  ],
+                  "role": "user"
+                }
+              },
+              {
+                "author": "customer_service_agent",
+                "content": {
+                  "parts": [
+                    {
+                      "function_call": {
+                        "id": "adk-49687693-2315-49ed-8e28-9f729d02fe92",
+                        "args": {
+                          "customer_id": "CUST001"
+                        },
+                        "name": "get_purchase_history"
+                      }
+                    }
+                  ],
+                  "role": "model"
+                }
+              },
+              {
+                "author": "customer_service_agent",
+                "content": {
+                  "parts": [
+                    {
+                      "function_response": {
+                        "id": "adk-49687693-2315-49ed-8e28-9f729d02fe92",
+                        "name": "get_purchase_history",
+                        "response": {
+                          "orders": [
+                            {
+                              "order_id": "ORD-101",
+                              "date": "2023-10-15",
+                              "items": [
+                                "Wireless Headphones"
+                              ],
+                              "total": 120.0,
+                              "status": "delivered"
+                            },
+                            {
+                              "order_id": "ORD-102",
+                              "date": "2023-11-01",
+                              "items": [
+                                "USB-C Cable",
+                                "Phone Case"
+                              ],
+                              "total": 35.0,
+                              "status": "refunded"
+                            }
+                          ]
+                        }
+                      }
+                    }
+                  ],
+                  "role": "user"
+                }
+              }
+            ]
+          },
+          "creation_timestamp": 1776858523.203648
+        }
+      ],
+      "session_input": {
+        "app_name": "customer_service_agent",
+        "user_id": "user"
+      },
+      "creation_timestamp": 1776858537.809531
+    }
+  ],
+  "creation_timestamp": 1776857943.5487008
+}
